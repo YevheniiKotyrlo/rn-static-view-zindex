@@ -11,7 +11,7 @@ CSS stacks a flex item whose `z-index` is not `auto` by that `z-index` whatever 
 
 By hand, on an Android device:
 
-1. Build and install the release APK: `cd ReproducerApp/android && ./gradlew assembleRelease && adb install -r app/build/outputs/apk/release/app-release.apk`.
+1. Build and install the release APK: `cd ReproducerApp && yarn install && cd android && ./gradlew assembleRelease && adb install -r app/build/outputs/apk/release/app-release.apk`.
 2. Open the app. The `relative` row shows red over blue where the two overlap; the `static` row shows blue over red.
 
 Scripted: `./reproduce.sh`, with one Android device attached (`ANDROID_SERIAL` picks one of several) and node, yarn and a JDK installed, builds and installs the app, takes a screenshot, and reads each row's colour at 25, 75 and 125 points from its left edge, half way down. It exits 1 while the `static` row shows blue where the two overlap and the `relative` row red, 0 once the `static` row shows red there too, and 2 when a step fails. The screenshot lands in `screenshot.png`.
