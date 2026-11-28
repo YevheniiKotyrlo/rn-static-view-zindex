@@ -1,6 +1,6 @@
 # A `position: 'static'` View's `zIndex` stacks nothing
 
-React Native 0.90.0-nightly-20261127-7a2d1d257, from the [React Native reproducer template](https://github.com/react-native-community/reproducer-react-native). `App.tsx` renders two rows, each a red 100x100 View with `zIndex: 1` and `marginRight: -50` followed by a blue 100x100 View, so the two overlap by 50 points:
+React Native 0.90.0-nightly-20261128-32260ddbe, from the [React Native reproducer template](https://github.com/react-native-community/reproducer-react-native). `App.tsx` renders two rows, each a red 100x100 View with `zIndex: 1` and `marginRight: -50` followed by a blue 100x100 View, so the two overlap by 50 points:
 
 1. the red View with `position: 'static'`;
 2. the red View with `position: 'relative'`.
